@@ -1,0 +1,28 @@
+.tracker-container {
+  padding: 20px;
+  justify-content: center;
+}
+
+/* Default / Incomplete Box (White background + Green border) */
+.chip-box.MuiChip-root {
+  border-radius: 6px !important;
+  font-weight: bold !important;
+  font-size: 14px !important;
+  padding: 18px 10px !important;
+  background-color: #ffffff !important;
+  color: #2e7d32 !important;
+  border: 2px solid #2e7d32 !important;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Completed / Active Box (Green background + White text) */
+.chip-box.active.MuiChip-root {
+  background-color: #2e7d32 !important;
+  color: #ffffff !important;
+  border: 2px solid #2e7d32 !important;
+}
+
+.chip-box.MuiChip-root:hover {
+  opacity: 0.9;
+}
